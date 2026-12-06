@@ -250,6 +250,3 @@ BriefReady aims to make project planning more transparent, structured, and relia
 Instead of allowing unclear requirements to become development problems, it helps teams identify questions, understand risks, and establish a shared understanding of the project before implementation begins.
 
 
----
-
-*Built as a hackathon project by Chaos Duo.*
