@@ -1,0 +1,12 @@
+{
+  "name": "briefready",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Private, evidence-linked project scope analysis",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "jspdf": "^4.2.1"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101311" />
+  <title>BriefReady — Scope intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="BriefReady home"><span class="brand-mark">B<span>✳</span></span><span>briefready<small>THE SCOPE ENGINE</small></span></a>
+      <button class="workspace"><span class="workspace-icon">W</span><span>My workspace<small>Private in this browser</small></span><span class="chevron">⌄</span></button>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button data-page="dashboard" class="nav-item"><span>⌂</span>Overview</button>
+        <button data-page="analysis" class="nav-item"><span>◉</span>Scope X-Ray</button>
+        <button data-page="requirements" class="nav-item"><span>▤</span>Requirements</button>
+        <button data-page="questions" class="nav-item"><span>✳</span>Clarification Copilot<i class="dot"></i></button>
+        <button data-page="changes" class="nav-item"><span>⤳</span>Change simulator</button>
+        <button data-page="criteria" class="nav-item"><span>☑</span>Definition of Done</button>
+        <button data-page="brief" class="nav-item"><span>▧</span>Living brief</button>
+        <button data-page="ledger" class="nav-item"><span>◷</span>Decision ledger</button>
+      </nav>
+      <div class="side-project"><div class="nav-label">YOUR PROJECT <button class="tiny-plus" id="newProject">+</button></div><button class="project-link active-project"><span class="project-dot"></span><span id="projectLabel">No brief yet</span></button></div>
+      <div class="side-bottom"><div class="ai-status"><span class="pulse"></span><span>Analysis ready<small>YOUR BRIEF · PRIVATE</small></span><span class="spark">✳</span></div><button class="user-card"><span class="avatar">W</span><span>Workspace<small>Saved in this browser</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><div class="crumb"><span>Projects</span><b>/</b><strong>No project yet</strong><span class="demo-tag">PRIVATE WORKSPACE</span></div><div class="top-actions"><span class="saved"><span class="saved-dot"></span>Saved in this browser</span><button class="help-button" data-page="about">? <span>How it works</span></button><button class="mobile-menu" id="mobileMenu">☰</button></div></header>
+      <div class="content" id="content"></div>
+      <footer class="disclaimer"><span>✳</span> Analysis is a decision aid. Review findings and confirm project decisions with relevant stakeholders.</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <div id="modal-root"></div>
+  <script src="vendor/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
