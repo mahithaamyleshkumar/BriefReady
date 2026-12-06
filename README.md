@@ -229,7 +229,7 @@ If your repository uses a different start command, follow the scripts specified 
 - The Living Project Brief export has a known recorded-decisions rendering issue that requires correction and retesting.
 - No formal user-study results or guaranteed AI accuracy claims are made.
 
-## Future Improvements — Round 3
+## Future Improvements 
 
 ### 1. Advanced Evidence-Backed Requirement Intelligence
 
