@@ -2,9 +2,6 @@
 
 BriefReady helps teams turn a real project brief into a clearer, reviewable scope. It identifies requirements, ambiguities, missing decisions, and questions to resolve before work begins.
 
-**Live website:** [briefready-ecru.vercel.app](https://briefready-ecru.vercel.app)  
-**GitHub repository:** [mahithaamyleshkumar/BriefReady](https://github.com/mahithaamyleshkumar/BriefReady)
-
 The workspace starts blank. There are no sample clients, demo projects, or prefilled findings.
 
 ## What it includes
