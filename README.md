@@ -172,18 +172,6 @@ Gemini integration is optional and may be unavailable intermittently. AI-generat
 9. Review the Living Project Brief.
 10. Export the project documentation as PDF.
 
-## Live Application
-
-**Deployed application:**
-
-https://briefready-akmv.vercel.app
-
-**GitHub Repository:**
-
-https://github.com/mahithaamyleshkumar/BriefReady
-
-## Running Locally
-
 ### Prerequisites
 
 - Node.js installed.
